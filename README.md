@@ -1,6 +1,6 @@
-# Workshop on Advancements in Applied Machine-learning and Data Analytics at [ICCSA](https://iccsa.org/) 2026 
+# Workshop on Advancements in Applied Machine Learning and Data Analytics at the 27th International Conference on Computational Science and Its Applications ([ICCSA](https://iccsa.org/)) 2027. 
 
-Workshop organized in conjuction with ICCSA 2026, June 30- July 3, 2026 in collaboration with University of Minho, Braga, Portugal..
+Workshop organized in conjunction with ICCSA 2027 on June 22-25, 2027, in Bali (Indonesia) in collaboration with Monash University and LaTrobe University (Australia).
 
 ## Topics
 
@@ -21,10 +21,10 @@ The workshop will run with a single, half a day, session covering the following 
 
 ## Key dates and information
 
-- **Paper submission deadline:** ~~March 20, 2026~~  --> new April 5, 2026
-- **Decision to authors:** April 20, 2026
-- **Camera ready papers due:** May 8, 2026
-- **Registration and payment ends (hard deadline):** May 8, 2026
+- **Paper submission deadline:** April 5, 2027 TO BE UPDATED
+- **Decision to authors:** April 20, 2027 TO BE UPDATED
+- **Camera ready papers due:** May 8, 2027 TO BE UPDATED
+- **Registration and payment ends (hard deadline):** May 8, 2027 TO BE UPDATED
 - **Submission website:** [iccsa](https://ess.iccsa.org/cgi-bin/login.py)
 
 
@@ -35,7 +35,8 @@ The workshop will run with a single, half a day, session covering the following 
 
 
 ## Previous editions
-- [AAMDA2025](https://aamda2026.github.io/workshop/) - [Computational Science and Its Applications – ICCSA 2025 Workshops](https://link.springer.com/book/10.1007/978-3-031-97576-9)
+- [AAMDA2026](https://aamda2026.github.io/workshop/) - [Computational Science and Its Applications – ICCSA 2026 Workshops](https://link.springer.com/book/10.1007/978-3-032-30533-6)
+- [AAMDA2025](https://aamda2025.github.io/workshop/) - [Computational Science and Its Applications – ICCSA 2025 Workshops](https://link.springer.com/book/10.1007/978-3-031-97576-9)
 - [AAMDA2022](https://2022.iccsa.org/workshops.html) - [Computational Science and Its Applications – ICCSA 2022 Workshops](https://link.springer.com/book/10.1007/978-3-031-10536-4)
 - [AAMDA2021](https://2021.iccsa.org/workshops.html) - [Computational Science and Its Applications – ICCSA 2021 Workshops](https://link.springer.com/book/10.1007/978-3-030-86653-2)
   
