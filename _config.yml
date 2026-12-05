@@ -14,7 +14,7 @@ keywords: computer-vision, sport medicine, machine-learning, ai, nuclear-imaging
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
-url: https://aamda2026.github.io
+url: https://aamda2027.github.io
 baseurl: /workshop
 last_updated: true # set to true if you want to display last updated in the footer
 impressum_path:
@@ -67,7 +67,7 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 # Social integration
 # -----------------------------------------------------------------------------
 
-github_username: aamda2026 # your GitHub user name
+github_username: aamda2027 # your GitHub user name
 gitlab_username: # your GitLab user name
 twitter_username: # your Twitter handle
 mastodon_username: # your mastodon instance+username in the format instance.tld/@username
