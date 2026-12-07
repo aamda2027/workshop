@@ -21,10 +21,10 @@ The workshop will run with a single, half a day, session covering the following 
 
 ## Key dates and information
 
-- **Paper submission deadline:** April 5, 2027 TO BE UPDATED
-- **Decision to authors:** April 20, 2027 TO BE UPDATED
-- **Camera ready papers due:** May 8, 2027 TO BE UPDATED
-- **Registration and payment ends (hard deadline):** May 8, 2027 TO BE UPDATED
+- **Paper submission deadline:** March 30, 2027
+- **Decision to authors:** April 20, 2027
+- **Camera ready papers due:** May 3, 2027
+- **Registration and payment ends (hard deadline):** May 3, 2027
 - **Submission website:** [iccsa](https://ess.iccsa.org/cgi-bin/login.py)
 
 
